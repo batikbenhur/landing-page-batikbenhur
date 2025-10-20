@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seragam Batik Custom Design Eksklusif dari Batik Benhur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow-x: hidden !important;
+            width: 100%;
+        }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #f8fafc;
+        }
+        #produk-fisik-lp {
+            width: 100%;
+            overflow-x: hidden;
+            background-color: #f8fafc;
+        }
+        #produk-fisik-lp a, #produk-fisik-lp a:visited {
+            color: inherit;
+            text-decoration: none !important;
+        }
+        #sticky-cta a {
+            color: #ffffff !important;
+            text-decoration: none !important;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        details > summary { list-style: none; }
+        details summary::-webkit-details-marker { display: none; }
+        #produk-fisik-lp .video-container { position: relative; width: 100%; }
+        #produk-fisik-lp .video-container.aspect-video { padding-top: 56.25%; }
+        #produk-fisik-lp .video-container.aspect-square { padding-top: 100%; }
+        #produk-fisik-lp .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+    </style>
+</head>
+<body class="bg-slate-50">
+    <div id="produk-fisik-lp">
+        <main class="text-slate-800 pb-24 md:pb-0">
+            <section id="product" class="py-12 md:py-16">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-start">
+                        <div>
+                            <img id="main-image" src="https://placehold.co/800x800/f1f5f9/334155?text=Gambar+Utama" alt="Gambar Produk Utama" class="w-full h-auto rounded-xl shadow-md object-cover aspect-square">
+                        </div>
+                        <div class="flex flex-col">
+                            <h1 class="text-3xl md:text-4xl font-bold text-slate-900">Tampilkan Identitas <span class="font-extrabold" style="color:#0ea5e9;">Unik & Berkelas</span> dengan Seragam Batik Custom Eksklusif</h1>
+                            <div class="mt-3 flex items-center gap-4">
+                                <div class="flex"><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg></div>
+                                <a href="#reviews" class="text-sm text-slate-500 hover:underline">1,234 ulasan</a>
+                            </div>
+                            <p class="mt-4 text-lg text-slate-600">Wujudkan keseragaman yang elegan dan penuh makna untuk perusahaan, instansi, komunitas, sekolah, atau keluarga besar Anda.</p>
+                            <div class="my-6">
+                                <span class="text-4xl font-bold text-slate-900">Mulai dari Rp175.000/pcs</span>
+                                <span class="ml-3 text-xl text-slate-400 line-through">Rp250.000/pcs</span>
+                            </div>
+                            <a href="#product" class="w-full text-center text-lg font-bold rounded-lg px-8 py-4 inline-block transition-transform hover:scale-105 shadow-lg" style="background-color: #0ea5e9; box-shadow: 0 4px 14px 0 #0ea5e955; color: #ffffff;">
+                                Pesan Sekarang & Dapatkan Diskon Spesial
+                            </a>
+                            <p class="mt-4 text-sm text-slate-500 flex items-center justify-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-green-500"></i> Jaminan Kualitas Batik Benhur</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="bg-slate-50 py-12 md:py-20">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-2xl mx-auto mb-12">
+                        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Fitur Utama yang Mengubah Segalanya</h2>
+                        <p class="mt-3 text-lg text-slate-600">Setiap fitur dirancang dengan cermat untuk memberikan Anda hasil dan kenyamanan terbaik.</p>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                        
+        <div class="text-center p-2">
+            <div class="flex items-center justify-center h-12 w-12 rounded-full mx-auto mb-3" style="background-color: #0ea5e91A; color: #0ea5e9;">
+                <i data-lucide="Palette" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-1" style="color: #0ea5e9;">Desain Eksklusif Pilihan Anda</h3>
+            <p class="text-sm text-slate-500">Ciptakan motif batik sesuai logo atau tema acara Anda.</p>
+        </div>
+    
+        <div class="text-center p-2">
+            <div class="flex items-center justify-center h-12 w-12 rounded-full mx-auto mb-3" style="background-color: #0ea5e91A; color: #0ea5e9;">
+                <i data-lucide="Shirt" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-1" style="color: #0ea5e9;">Kain Katun Primisima Premium</h3>
+            <p class="text-sm text-slate-500">Halus, adem, dan nyaman dipakai sepanjang hari.</p>
+        </div>
+    
+        <div class="text-center p-2">
+            <div class="flex items-center justify-center h-12 w-12 rounded-full mx-auto mb-3" style="background-color: #0ea5e91A; color: #0ea5e9;">
+                <i data-lucide="Paintbrush" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-1" style="color: #0ea5e9;">Warna Tahan Lama & Cerah</h3>
+            <p class="text-sm text-slate-500">Pewarnaan berkualitas tinggi yang tidak mudah luntur.</p>
+        </div>
+    
+        <div class="text-center p-2">
+            <div class="flex items-center justify-center h-12 w-12 rounded-full mx-auto mb-3" style="background-color: #0ea5e91A; color: #0ea5e9;">
+                <i data-lucide="Landmark" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-semibold text-lg mb-1" style="color: #0ea5e9;">Karya Asli Pengrajin Pekalongan</h3>
+            <p class="text-sm text-slate-500">Dibuat oleh pengrajin berpengalaman dengan standar mutu tinggi.</p>
+        </div>
+    
+                    </div>
+                </div>
+            </section>
+
+            
+        <section class="py-12 md:py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                    <div class="order-1">
+                        <div class="w-full aspect-video bg-slate-100 rounded-xl shadow-inner flex items-center justify-center text-slate-500 font-semibold p-4 text-center">Ciptakan Identitas Unik Organisasi Anda</div>
+                    </div>
+                    <div class="order-2 text-center md:text-left">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Ciptakan Identitas Unik Organisasi Anda</h2>
+                        <p class="mt-4 text-slate-600">Desain batik custom memungkinkan Anda mengintegrasikan logo, warna, dan filosofi perusahaan atau komunitas ke dalam seragam, menciptakan identitas visual yang kuat dan tak terlupakan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="py-12 md:py-20 bg-slate-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                    <div class="order-1 md:order-2">
+                        <div class="w-full aspect-video bg-slate-100 rounded-xl shadow-inner flex items-center justify-center text-slate-500 font-semibold p-4 text-center">Kenyamanan Sepanjang Hari untuk Karyawan</div>
+                    </div>
+                    <div class="order-2 md:order-1 text-center md:text-left">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Kenyamanan Sepanjang Hari untuk Karyawan</h2>
+                        <p class="mt-4 text-slate-600">Menggunakan bahan Katun Primisima premium, seragam batik kami menjamin kenyamanan maksimal. Kain yang halus, adem, dan tidak panas membuat pemakainya tetap produktif dan nyaman dalam berbagai aktivitas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="py-12 md:py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                    <div class="order-1">
+                        <div class="w-full aspect-video bg-slate-100 rounded-xl shadow-inner flex items-center justify-center text-slate-500 font-semibold p-4 text-center">Investasi Jangka Panjang dalam Kualitas</div>
+                    </div>
+                    <div class="order-2 text-center md:text-left">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Investasi Jangka Panjang dalam Kualitas</h2>
+                        <p class="mt-4 text-slate-600">Dengan pewarnaan berkualitas tinggi dan material pilihan, seragam batik Anda akan tahan lama, tidak mudah luntur, dan tetap terlihat prima meski sering dicuci, menjadikannya investasi yang cerdas untuk citra profesional Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+            
+        <section class="py-12 md:py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                    <div class="space-y-5">
+                        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Apa Saja yang Anda Dapatkan dalam Pemesanan?</h2>
+                        <p class="text-lg text-slate-600">Setiap pesanan seragam batik custom Anda akan mendapatkan:</p>
+                        <ul class="space-y-3 pt-3 pl-0">
+                            <li class="flex items-start gap-3"><svg class="w-6 h-6 flex-shrink-0 text-green-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg><span class="font-medium text-slate-700">1x Kain Seragam Batik Custom Design Eksklusif per pcs (Minimum 100 pcs)</span></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="w-full aspect-square bg-slate-100 rounded-xl shadow-inner flex items-center justify-center text-slate-500 font-semibold text-2xl p-4 text-center">Isi Kotak Produk</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+
+            
+            <section id="reviews" class="py-16 bg-slate-50">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 class="text-3xl font-bold text-center text-slate-900 mb-10">Apa Kata Pelanggan Kami?</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        
+        <div class="border border-slate-200 p-6 rounded-lg bg-white shadow-sm">
+            <div class="flex"><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg></div>
+            <p class="mt-4 text-slate-700">""Batik Benhur berhasil menerjemahkan logo perusahaan kami menjadi motif batik yang sangat elegan dan berkelas. Kualitas kainnya juga sangat nyaman dipakai.""</p>
+            <div class="flex items-center mt-4">
+                <img src="https://placehold.co/40x40/e2e8f0/334155?text=P" alt="Budi Santoso, CEO PT. Maju Jaya" class="w-10 h-10 rounded-full mr-3 object-cover">
+                <span class="font-bold text-slate-900">Budi Santoso, CEO PT. Maju Jaya</span>
+            </div>
+        </div>
+    
+        <div class="border border-slate-200 p-6 rounded-lg bg-white shadow-sm">
+            <div class="flex"><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg></div>
+            <p class="mt-4 text-slate-700">""Seragam batik untuk acara keluarga besar kami sangat dipuji! Desainnya unik dan bahannya adem. Proses pemesanan juga mudah dan responsif.""</p>
+            <div class="flex items-center mt-4">
+                <img src="https://placehold.co/40x40/e2e8f0/334155?text=P" alt="Putri Lestari, Koordinator Acara Keluarga" class="w-10 h-10 rounded-full mr-3 object-cover">
+                <span class="font-bold text-slate-900">Putri Lestari, Koordinator Acara Keluarga</span>
+            </div>
+        </div>
+    
+        <div class="border border-slate-200 p-6 rounded-lg bg-white shadow-sm">
+            <div class="flex"><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg><svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg></div>
+            <p class="mt-4 text-slate-700">""Produksi seragam untuk instansi kami berjalan lancar. Hasilnya sesuai ekspektasi, warna tidak luntur, dan pengiriman tepat waktu. Sangat direkomendasikan!""</p>
+            <div class="flex items-center mt-4">
+                <img src="https://placehold.co/40x40/e2e8f0/334155?text=P" alt="Agus Prabowo, Kepala Bagian Umum Dinas Sosial" class="w-10 h-10 rounded-full mr-3 object-cover">
+                <span class="font-bold text-slate-900">Agus Prabowo, Kepala Bagian Umum Dinas Sosial</span>
+            </div>
+        </div>
+    
+                    </div>
+                </div>
+            </section>
+            
+            
+        <section id="faq" class="py-12 md:py-20 bg-slate-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-slate-900 mb-10">Pertanyaan Umum</h2>
+                <div class="space-y-4"><details class="bg-white p-4 rounded-lg shadow-sm border group"><summary class="font-semibold cursor-pointer flex justify-between items-center text-slate-800"><span class="flex-1 pr-2">Berapa minimum pemesanan seragam batik custom?</span><i data-lucide="chevron-down" class="transition-transform duration-200 group-open:rotate-180 w-5 h-5 text-slate-500"></i></summary><div class="overflow-hidden"><p class="mt-3 text-slate-600 pt-2 border-t border-slate-200">Minimum pemesanan adalah 100 pcs untuk setiap desain custom.</p></div></details><details class="bg-white p-4 rounded-lg shadow-sm border group"><summary class="font-semibold cursor-pointer flex justify-between items-center text-slate-800"><span class="flex-1 pr-2">Apakah saya bisa melihat preview desain sebelum produksi?</span><i data-lucide="chevron-down" class="transition-transform duration-200 group-open:rotate-180 w-5 h-5 text-slate-500"></i></summary><div class="overflow-hidden"><p class="mt-3 text-slate-600 pt-2 border-t border-slate-200">Tentu, kami akan memberikan konsultasi desain gratis dan preview motif sesuai identitas Anda.</p></div></details><details class="bg-white p-4 rounded-lg shadow-sm border group"><summary class="font-semibold cursor-pointer flex justify-between items-center text-slate-800"><span class="flex-1 pr-2">Berapa lama proses produksi seragam batik custom?</span><i data-lucide="chevron-down" class="transition-transform duration-200 group-open:rotate-180 w-5 h-5 text-slate-500"></i></summary><div class="overflow-hidden"><p class="mt-3 text-slate-600 pt-2 border-t border-slate-200">Waktu produksi bervariasi tergantung kompleksitas desain dan jumlah pesanan. Silakan hubungi kami untuk estimasi lebih lanjut.</p></div></details><details class="bg-white p-4 rounded-lg shadow-sm border group"><summary class="font-semibold cursor-pointer flex justify-between items-center text-slate-800"><span class="flex-1 pr-2">Apakah harga sudah termasuk ongkir dan pajak?</span><i data-lucide="chevron-down" class="transition-transform duration-200 group-open:rotate-180 w-5 h-5 text-slate-500"></i></summary><div class="overflow-hidden"><p class="mt-3 text-slate-600 pt-2 border-t border-slate-200">Ya, harga mulai dari Rp175.000/pcs sudah termasuk ongkir dan pajak untuk wilayah tertentu.</p></div></details></div>
+            </div>
+        </section>
+    
+
+            <footer class="py-8 bg-slate-800 text-slate-300">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <p>&copy; 2025 Seragam Batik Custom Design Eksklusif dari Batik Benhur. All rights reserved.</p>
+                </div>
+            </footer>
+        </main>
+        
+    <!-- Mobile Sticky CTA -->
+    <div id="sticky-cta" class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-sm border-t border-slate-200 p-4 z-40" style="transform: translateY(100%); transition: transform 0.3s ease-in-out;">
+      <a href="#product" class="w-full block text-center text-lg font-bold rounded-lg px-8 py-3 transition-transform hover:scale-105 shadow-lg" style="background-color: #0ea5e9; box-shadow: 0 4px 14px 0 #0ea5e955;">
+          Pesan Sekarang & Dapatkan Diskon Spesial
+      </a>
+    </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            lucide.createIcons();
+            
+            // Image gallery logic
+            const mainImage = document.getElementById('main-image');
+            const thumbnails = document.querySelectorAll('.thumbnail-img');
+            if (mainImage && thumbnails.length > 0) {
+                thumbnails.forEach(thumb => {
+                    thumb.addEventListener('click', function() {
+                        if (this instanceof HTMLImageElement) {
+                            mainImage.src = this.src;
+                        }
+                        thumbnails.forEach(t => {
+                            if (t instanceof HTMLElement) t.style.borderColor = 'transparent';
+                        });
+                        if (this instanceof HTMLElement) {
+                            this.style.borderColor = '#0ea5e9';
+                        }
+                    });
+                });
+            }
+
+            // Sticky CTA logic
+            const productSection = document.getElementById('product');
+            const stickyCta = document.getElementById('sticky-cta');
+            if (productSection && stickyCta) {
+                let isStickyVisible = false;
+                const handleScroll = () => {
+                    const rect = productSection.getBoundingClientRect();
+                    const shouldBeVisible = rect.bottom < 0; // Show when product section is scrolled past
+
+                    if (shouldBeVisible && !isStickyVisible) {
+                        stickyCta.style.transform = 'translateY(0)';
+                        isStickyVisible = true;
+                    } else if (!shouldBeVisible && isStickyVisible) {
+                        stickyCta.style.transform = 'translateY(100%)';
+                        isStickyVisible = false;
+                    }
+                };
+                window.addEventListener('scroll', handleScroll, { passive: true });
+                window.addEventListener('resize', handleScroll);
+                handleScroll(); // Initial check
+            }
+        });
+    </script>
+    
+</body>
+</html>
+    
